@@ -1,4 +1,4 @@
-# 💳 Credit Card Customer & Transaction Analysis
+<img width="1365" height="780" alt="Transaction" src="https://github.com/user-attachments/assets/60bf568f-6f60-4f20-98d2-e30224ab6211" /># 💳 Credit Card Customer & Transaction Analysis
 
 Designed an interactive **Credit Card Analytics Power BI dashboard** to analyze customer behavior, transaction performance, revenue, credit utilization, card categories, and customer demographics.
 
@@ -10,12 +10,20 @@ The dashboard transforms prepared credit card data into interactive visual repor
 
 1. **Credit Card Customer Report**  
    Provides an overview of customer demographics, revenue contribution, income, and customer segmentation.
+   
+   <img width="1358" height="776" alt="Customer_Report" src="https://github.com/user-attachments/assets/fce90d23-53e3-4738-85b6-aeb83454499e" />
 
-2. **Credit Card Transaction Report**  
+
+3. **Credit Card Transaction Report**  
    Focuses on transaction performance, revenue, card categories, expenditure types, customer jobs, education levels, and transaction channels.
 
-3. **Credit Risk & Card Performance**  
+   <img width="1365" height="780" alt="Transaction" src="https://github.com/user-attachments/assets/47024beb-64f0-4f21-989c-9215ce9520e4" />
+
+
+5. **Credit Risk & Card Performance**  
    Evaluates card utilization, delinquency, activation, credit limits, and revolving balances.
+
+   <img width="1364" height="788" alt="Credit Risk   Card Performance" src="https://github.com/user-attachments/assets/7cc595ef-1c68-4b17-8f8d-94322e992af2" />
 
 ---
 
@@ -248,5 +256,5 @@ Credit_Card_Financial_Report/
 │   └── credit_card_analysis.png
 └── Data/
 |   ├── credit_card.png
-│   └── customer.pn
+    └── customer.png
 
