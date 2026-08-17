@@ -255,6 +255,6 @@ Credit_Card_Financial_Report/
 │   ├── transaction_report.png
 │   └── credit_card_analysis.png
 └── Data/
-|   ├── credit_card.png
-    └── customer.png
+|   ├── credit_card.csv
+    └── customer.csv
 
