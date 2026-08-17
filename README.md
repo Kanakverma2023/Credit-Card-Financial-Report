@@ -1,4 +1,4 @@
-<img width="1365" height="780" alt="Transaction" src="https://github.com/user-attachments/assets/60bf568f-6f60-4f20-98d2-e30224ab6211" /># 💳 Credit Card Customer & Transaction Analysis
+# 💳 Credit Card Customer & Transaction Analysis
 
 Designed an interactive **Credit Card Analytics Power BI dashboard** to analyze customer behavior, transaction performance, revenue, credit utilization, card categories, and customer demographics.
 
